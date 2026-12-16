@@ -5505,3 +5505,16 @@ textarea.mac-glass-input {
   }
 }
 
+@media (max-width: 767px) {
+  .portfolio-hero-redesign .hero-portrait-circle-mask .hero-portrait {
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+  }
+
+  .portfolio-hero-redesign .hero-portrait-popout {
+    display: none;
+  }
+}
+
