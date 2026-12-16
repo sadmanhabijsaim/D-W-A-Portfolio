@@ -1979,6 +1979,32 @@ body.lightbox-open {
   overflow-wrap: anywhere;
 }
 
+.skill-name-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skill-icon-group {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 3px;
+}
+
+.skill-icon-group .skill-logo {
+  width: 18px;
+  height: 18px;
+  flex-basis: 18px;
+}
+
+.skill-logo {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  object-fit: contain;
+}
+
 .skill-pct {
   font-family: var(--font-mono);
   color: var(--accent-cyan);
@@ -5401,13 +5427,81 @@ textarea.mac-glass-input {
   }
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1279px) {
+  .portfolio-hero-redesign .dock-nav-label {
+    display: block;
+    font-size: 10px;
+  }
+
+  .portfolio-hero-redesign .dock-nav-item {
+    gap: 4px;
+    padding: 5px 6px;
+  }
+
+  .portfolio-hero-redesign .dock-nav-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .portfolio-hero-redesign .btn-download-cv {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .portfolio-hero-redesign .btn-download-cv span,
+  .portfolio-hero-redesign .nav-dock-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 1099px) {
+  .portfolio-hero-redesign .dock-nav-label {
+    display: none;
+  }
+
+  .portfolio-hero-redesign .dock-nav-icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 767px) {
   .portfolio-hero-redesign .mac-dock-menu {
     display: none;
   }
 
   .portfolio-hero-redesign .hamburger-btn {
     display: flex;
+  }
+}
+
+@media (min-width: 1600px) {
+  .content-wrapper {
+    max-width: clamp(1240px, 78vw, 1680px);
+  }
+
+  .mac-dock-navbar {
+    max-width: clamp(1260px, 78vw, 1700px);
+  }
+
+  .portfolio-hero-redesign .hero-title {
+    font-size: clamp(64px, 4vw, 76px);
+  }
+
+  .portfolio-hero-redesign .hero-visual-frame {
+    height: clamp(520px, 32vw, 620px);
+  }
+
+  .portfolio-hero-redesign .cyber-glow-circle {
+    width: min(92%, 520px);
+    height: min(92%, 520px);
+  }
+
+  .portfolio-hero-redesign .hero-portrait-shell {
+    width: min(82%, 480px);
   }
 }
 

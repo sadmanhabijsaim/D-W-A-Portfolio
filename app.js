@@ -19,7 +19,7 @@
    * Sets up ScrollSpy to automatically highlight active navigation item
    */
   function initScrollSpy() {
-    const sections = document.querySelectorAll('section[id], #skills');
+    const sections = document.querySelectorAll('section[id], #skills, #journey');
     const navLinks = document.querySelectorAll('.nav-link');
 
     function checkActiveSection() {
